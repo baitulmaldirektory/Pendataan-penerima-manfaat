@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+/* HIGH ACCURACY PRINT MEDIA QUERIES FOR GOVERNMENT STATEMENT LETTERS */
+@media print {
+  /* Set standard body margins */
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+  
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt;
+  }
+
+  /* Hide all external application layouts */
+  #applet-root,
+  header,
+  .no-print,
+  #navigation-tabs,
+  #connectivity-sync-card,
+  #registration-form-container,
+  #aceh-map-card,
+  #kpi-panel,
+  #page-quick-guide,
+  #data-table-section,
+  #phone-preview-mockup,
+  #notifications-panel,
+  #exporter-card,
+  #connectivity-sync-card,
+  #masyarakat-status-card {
+    display: none !important;
+  }
+
+  /* Isolate printable content to occupy full width */
+  #printable-letter-content {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    font-family: 'Times New Roman', Times, serif !important;
+  }
+
+  /* Ensure background colors/borders in letters print faithfully */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+

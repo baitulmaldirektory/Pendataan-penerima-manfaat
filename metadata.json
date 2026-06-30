@@ -1,0 +1,6 @@
+{
+  "name": "Baitul Mal Aceh - Pendataan Bantuan Sosial",
+  "description": "Sistem informasi pendataan penerima manfaat bantuan sosial Baitul Mal Aceh yang terintegrasi dengan peta sebaran, verifikasi NIK real-time, akses multi-user, notifikasi otomatis, ekspor PDF/Excel, dan dukungan luring (offline) dengan sinkronisasi otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
